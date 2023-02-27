@@ -11,6 +11,9 @@ Have an open MS Word file.
 4. Choose **Picture from file**
 5. Choose the GIF from the list and press **Insert**
 
+![](https://github.com/mariaberdichevsky/Writing_samples/blob/main/Screenshot%202023-02-27%20at%2014.26.39.png)
+
+![](https://github.com/mariaberdichevsky/Writing_samples/blob/main/Screenshot%202023-02-27%20at%2014.28.00.png)
 
 
 ### Result

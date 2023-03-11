@@ -3,7 +3,8 @@ The app helps to quickly make arithmetic calculations.
 
 ## Calculator's uses:  (infographic)
 
-## Example: Adding all the receipts after a shopping haul  (gif)
+## Example: Adding all the receipts after a shopping haul to calculate the damage to your bank account.
+
 
 # Calculator buttons and their meanings (table)
 

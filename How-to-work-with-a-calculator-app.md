@@ -1,11 +1,14 @@
 # What is a calculator app?
 The app helps to quickly make arithmetic calculations.
 
-## Calculator's uses: 
+
+![](https://github.com/mariaberdichevsky/Writing_samples/blob/main/Calculator%20App%20uses.jpg)
 
 
-#### Use example: Adding all the expenses after a shopping haul to calculate the damage to your bank account.
-gif
+#### Example: 
+Adding all the expenses after a shopping haul to calculate the damage to your bank account.
+
+![](https://github.com/mariaberdichevsky/Writing_samples/blob/main/4ROl.gif)
 
 # Calculator buttons and their meanings 
 | **Button** | **Meaning** |
@@ -25,11 +28,11 @@ gif
 Open the calculator app on your phone
 #### Steps:
 1. Press any number
-2. Press on any action button (addition, subtraction, etc.)
+2. Press any action button (addition, subtraction, etc.)
 3. Press another number
-4. To get the result, press on the equals sign.
-5. The result appears at the top of the screen.
-6. To start a new calculation press C to Clear input.
+4. Press the equals sign to get the result
+>>> The result appears at the top of the screen
+5. To start a new calculation press C to clear the input
 
 ### Example 1: Adding apples
 You want to know the sum of 10 + 2.

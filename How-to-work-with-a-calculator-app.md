@@ -1,7 +1,8 @@
 # What is a calculator app?
 The app helps to quickly make arithmetic calculations.
 
-## Calculator's uses:  (infographic)
+## Calculator's uses: 
+
 
 #### Use example: Adding all the expenses after a shopping haul to calculate the damage to your bank account.
 gif
